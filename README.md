@@ -1,6 +1,3 @@
----
-
-```markdown
 # 🖼️ Image Processing Toolbox (Desktop Application)
 
 A comprehensive, desktop-based **Image Processing & Analysis Toolbox** built with **Python**, **Tkinter**, **OpenCV**, and **PIL**. Designed with a modern UI featuring **Light/Dark mode support**, this application provides standard spatial domain processing, frequency domain filtering, image compression (including a custom Huffman implementation), OCR text extraction, and quantitative image quality metrics.
